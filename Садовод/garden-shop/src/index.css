@@ -1,0 +1,37 @@
+:root {
+  --green: #1E6F25;
+  --green-dark: #15551b;
+  --black: #2B2B2B;
+  --gray: #6F6F6F;
+  --light-gray: #F5F5F5;
+  --white: #FFFFFF;
+}
+/* ————— RESET ————— */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #F5F5F5;
+  color: #2B2B2B;
+}
+
+/* Контейнер */
+.container {
+  width: 100%;
+  /* max-width: 1280px; */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Скрываем скролл на небольших блоках */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}

@@ -1,0 +1,190 @@
+.wrapper {
+  max-width: 1620px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.cartLayout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px 20px;
+  position: relative;
+}
+
+.img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.info {
+  flex: 1;
+}
+
+.name {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.qtyBlock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qtyBlock button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.prices {
+  text-align: right;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.old {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 14px;
+}
+
+.remove {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.orderBox {
+  position: sticky;
+  top: 110px;
+  background: #d4d4d4;
+  border-radius: 16px;
+  padding: 24px;
+  max-height: 420px;
+}
+
+.orderBox h3 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.orderBox p {
+  font-size: 30px;
+  font-weight: 700;
+  color: #6e6e6e; 
+}
+
+.total {
+  font-size: 45px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+}
+
+.orderBtn {
+  width: 100%;
+  background: var(--green);
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* EMPTY STATE */
+.emptyBlock {
+  margin-top: 40px;
+}
+
+.empty {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.greenBtn {
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalBox {
+  background: white;
+  padding: 32px 40px;
+  border-radius: 16px;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+.modalClose {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+.error {
+  color: red;
+  font-size: 14px;
+  margin: -6px 0 10px;
+}

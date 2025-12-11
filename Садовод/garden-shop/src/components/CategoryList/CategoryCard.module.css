@@ -1,0 +1,18 @@
+.card {
+  text-decoration: none;
+  color: #000;
+  display: block;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.title {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 600;
+}

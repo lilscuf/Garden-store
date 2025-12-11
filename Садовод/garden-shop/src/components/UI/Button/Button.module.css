@@ -1,0 +1,26 @@
+.btn {
+    background: var(--green);
+    color: #fff;
+    padding: 12px 24px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 600;
+  }
+  
+  .btn:hover {
+    background: var(--green-dark);
+  }
+  
+  .btn_white {
+    background: #fff;
+    color: var(--green);
+    border: 2px solid var(--green);
+  }
+  
+  .btn_white:hover {
+    background: var(--green);
+    color: #fff;
+  }

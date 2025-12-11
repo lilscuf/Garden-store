@@ -1,0 +1,33 @@
+.hero {
+    height: 500px;
+    border-radius: 20px;
+    width: 97.6vw;
+    background: url("../../../public/images/home/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 70px;
+    margin-bottom: 80px;
+  }
+  
+  .content {
+    max-width: 680px;
+  }
+  
+  .title {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    color: white;
+  }
+  
+  @media (max-width: 900px) {
+    .hero {
+      padding: 40px;
+      height: 360px;
+    }
+  
+    .title {
+      font-size: 40px;
+    }
+  }
